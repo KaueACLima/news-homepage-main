@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Página de notícias moderna inspirada no desafio Frontend Mentor. Desenvolvido por Kauê Lima.">
+
+
+    <!--  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- FavIcon -->
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./src/css/reset.css" />
+    <link rel="stylesheet" href="./src/css/variables.css" />
+    <link rel="stylesheet" href="./src/css/index.css" />
+    <link rel="stylesheet" href="./src/css/menu.css" />
+
+    <title>Frontend Mentor | News homepage</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo-marca-container">
+        <a href="#">
+          <img src="./src/assets/images/logo.svg" alt="Logo" />
+        </a>
+      </div>
+
+      <nav class="nav">
+        <button
+          id="menuToggle"
+          class="menu-toggle"
+          aria-label="Abrir menu"
+          aria-controls="menu-lateral"
+          aria-expanded="false"
+        >
+          <img src="./src/assets/images/icon-menu.svg" alt="Abrir menu" />
+        </button>
+
+        <div id="menuOverlay" class="menu-overlay"></div>
+
+        <button id="closeMenu" class="close-menu" aria-label="Fechar menu">
+          <img
+            src="./src/assets/images/icon-menu-close.svg"
+            alt="Fechar menu"
+          />
+        </button>
+
+        <ul id="menuLateral" class="menu-lateral">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">New</a></li>
+          <li><a href="#">Popular</a></li>
+          <li><a href="#">Trending</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <section class="hero-content-image">
+        <picture>
+          <source
+            media="(min-width: 768px)"
+            srcset="./src/assets/images/image-web-3-desktop.jpg"
+          />
+          <source
+            media="(max-width: 465px)"
+            srcset="./src/assets/images/image-web-3-mobile.jpg"
+          />
+          <img
+            src="./src/assets/images/image-web-3-mobile.jpg"
+            alt="Jogador usando headset enquanto joga no computador"
+          />
+        </picture>
+      </section>
+      <section class="hero-content">
+        <h1 class="title">The Bright Future of Web 3.0?</h1>
+        <div>
+          <p>
+            We dive into the next evolution of the web that claims to put the
+            power of the platforms back into the hands of the people. But is it
+            really fulfilling its promise?
+          </p>
+          <button class="btn-read-more">Read more</button>
+        </div>
+      </section>
+      <aside class="hero-sidebar">
+        <div class="sidebar-title">New</div>
+
+        <div class="sidebar-item">
+          <a href="#" class="sidebar-item-title">Hydrogen VS Electric Cars</a>
+          <p>Will hydrogen-fueled cars ever catch up to EVs?</p>
+        </div>
+
+        <div class="sidebar-item">
+          <a href="#" class="sidebar-item-title"
+            >The Downsides of AI Artistry</a
+          >
+          <p>
+            What are the possible adverse effects of on-demand AI image
+            generation?
+          </p>
+        </div>
+
+        <div class="sidebar-item">
+          <a href="#" class="sidebar-item-title">Is VC Funding Drying Up?</a>
+          <p>
+            Private funding by VC firms is down 50% YOY. We take a look at what
+            that means.
+          </p>
+        </div>
+      </aside>
+      <section class="articles-grid">
+        <article class="article-card">
+          <div class="article-image">
+            <img
+              src="./src/assets/images/image-retro-pcs.jpg"
+              alt="Image Retro PCs"
+            />
+          </div>
+          <div class="article-info">
+            <span class="article-number">01</span>
+            <a href="#" class="article-info-title">Reviving Retro PCs</a>
+            <p>What happens when old PCs are given modern upgrades?</p>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <div class="article-image">
+            <img
+              src="./src/assets/images/image-top-laptops.jpg"
+              alt="Image Top 10 Laptops of 2022"
+            />
+          </div>
+          <div class="article-info">
+            <span class="article-number">02</span>
+            <a href="#" class="article-info-title">Top 10 Laptops of 2022</a>
+            <p>Our best picks for various needs and budgets.</p>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <div class="article-image">
+            <img
+              src="./src/assets/images/image-gaming-growth.jpg"
+              alt="Image The Growth of Gaming"
+            />
+          </div>
+          <div class="article-info">
+            <span class="article-number">03</span>
+            <a href="#" class="article-info-title">The Growth of Gaming</a>
+            <p>How the pandemic has sparked fresh opportunities.</p>
+          </div>
+        </article>
+      </section>
+      <div class="attribution">
+        Challenge by
+        <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+          >Frontend Mentor</a
+        >. Coded by <a href="#">Kauê Lima</a>.
+      </div>
+    </main>
+    <script src="./src/js/index.js"></script>
+  </body>
+</html>
